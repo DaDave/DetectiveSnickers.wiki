@@ -60,7 +60,7 @@ Game is a ...
 
 | #  | Assignment | Type | Status | Issue | Notes |
 |----|------------|------|--------|-------|-------|
-| 1  |            |      |        |  https://github.com/DaDave/JameGam-31/issues/1     |       |
+| 1  |            |      |        |       |       |
 | 2  |            |      |        |       |       |
 | 3  |            |      |        |       |       |
 | 4  |            |      |        |       |       |
@@ -74,4 +74,3 @@ Game is a ...
 | 12 |            |      |        |       |       |
 
 ### Next Steps
-[feature] Add an awesome feature ([#33][i33])
